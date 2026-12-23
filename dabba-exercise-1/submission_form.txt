@@ -1,0 +1,23 @@
+AI tool I used (ChatGPT, Gemini or Claude): Gemini
+
+THE AI'S NUMBERS
+Students in Nashik district: 10,710 [VERIFY against course file]
+Colleges the AI counted: 19
+Biggest campus, and its students: K. K. Wagh Institute of Engineering Education & Research (KKWIEER), 1,140 [VERIFY]
+Second biggest campus, and its students: MVP Samaj's KBT College of Engineering (KBTCOE), 1,020 [VERIFY]
+Colleges I put together as one campus: Sandip Institute of Technology & Research Centre (SITRC, 960) + Sandip Institute of Engineering & Management (SIEM, 720) = Sandip Foundation Campus, Mahiravani (1,680) [VERIFY]
+
+THE MONEY
+Students on my campus (which campus?): 1,680 (Sandip Foundation Campus: SITRC + SIEM, Mahiravani)
+40% live in hostels or PGs: 672
+8% of those order a dabba: 54 (exact: 53.76)
+Money a month (orders × 22 days × ₹120): ₹1,42,560 (exact: ₹1,41,926.40)
+The same for all of Nashik district, a month: ₹9,05,520 (exact: ₹9,04,780.80; based on 343 rounded / 342.72 exact orders from 4,284 hostel/PG students out of 10,710 total intake)
+
+CHECKED ON AICTE (college, courses, seats in the file, seats on AICTE, same?)
+1. K. K. Wagh Institute of Engineering Education & Research (KKWIEER, DTE 05121) | Courses: Computer, IT, AI & DS, Computer Science & Design, E&TC, Electrical, Civil, Mechanical, Robotics & Automation, Chemical | Seats in the file: [VERIFY] | Seats on AICTE: [VERIFY - DTE/College ref 1,080–1,140] | Same?: [VERIFY]
+2. MVP Samaj's KBT College of Engineering (KBTCOE, DTE 05108) | Courses: Computer, IT, AI & DS, Mechanical, Civil, E&TC, Electrical, Instrumentation & Control | Seats in the file: [VERIFY] | Seats on AICTE: [VERIFY - DTE/CET ref 1,020] | Same?: [VERIFY]
+
+MY DECISION
+I kept all 19 AICTE-approved/DTE-listed engineering colleges in Nashik district (10,710 total intake) [VERIFY]. I put these colleges together as one campus: Sandip Institute of Technology & Research Centre (SITRC, 960) and Sandip Institute of Engineering & Management (SIEM, 720), forming the Sandip Foundation Campus at Mahiravani (1,680 combined intake).
+My chart shows that the grouped Sandip Foundation Campus (1,680) is substantially larger than both K. K. Wagh Institute (1,140) and MVP Samaj's KBTCOE (1,020). So I will put my kitchen near Mahiravani on Trimbak Road (outside the Sandip Foundation Campus gate), because it lets a single kitchen serve 1,680 engineering intake students (~15.7% of Nashik district's total) in one concentrated semi-rural zone with high hostel/PG residency, generating an estimated ₹1,42,560/month from ~54 daily dabba orders with minimal delivery radius.

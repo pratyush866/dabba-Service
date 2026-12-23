@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabba Service Market Intelligence — Nashik District (2026)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 18c0-3 4-5 10-5s10 2 10 5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='18' y='21' width='28' height='8' rx='3' fill='white'/%3E%3Crect x='18' y='31' width='28' height='8' rx='3' fill='white' fill-opacity='0.88'/%3E%3Crect x='18' y='41' width='28' height='9' rx='3.5' fill='white' fill-opacity='0.75'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-elev: #0d1424;
+      --surface: #111a2e;
+      --surface-2: #17233c;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-strong: #2563eb;
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --rose: #f43f5e;
+      --rose-soft: rgba(244, 63, 94, 0.14);
+      --shadow: 0 20px 45px -20px rgba(0, 0, 0, 0.65);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f1f5f9;
+      --bg-elev: #ffffff;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-dim: #64748b;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --accent-strong: #1d4ed8;
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.1);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.1);
+      --rose: #e11d48;
+      --rose-soft: rgba(225, 29, 72, 0.1);
+      --shadow: 0 18px 40px -24px rgba(15, 23, 42, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(1100px 550px at 8% -10%, rgba(59, 130, 246, 0.14), transparent 60%),
+        radial-gradient(900px 480px at 92% -5%, rgba(16, 185, 129, 0.10), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    .container { max-width: 1320px; margin: 0 auto; padding: 20px 24px 56px; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg-elev) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    @media (min-width: 1200px) { .topbar-inner { flex-wrap: nowrap; } }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+    .brand-icon {
+      width: 44px; height: 44px; border-radius: 13px;
+      background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 55%, #10b981 100%);
+      display: grid; place-items: center;
+      color: #fff; flex-shrink: 0;
+      box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.55), inset 0 1px 1px rgba(255,255,255,0.35);
+    }
+    .brand-title-row { display: flex; align-items: center; gap: 8px; }
+    .brand-tag {
+      font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+      padding: 2px 7px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(59, 130, 246, 0.28);
+    }
+    .brand h1 { font-size: 15.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand p { font-size: 11.5px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      background: var(--surface-2);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .tab-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      padding: 7px 11px; border-radius: 8px; cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      background: var(--accent); color: #fff;
+      box-shadow: 0 4px 12px -2px rgba(59, 130, 246, 0.45);
+    }
+
+    .top-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .pill-status {
+      font-size: 12px; font-weight: 600; padding: 6px 11px;
+      border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text-muted);
+      display: inline-flex; align-items: center; gap: 6px;
+      white-space: nowrap;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
+    .dot.ok { background: var(--emerald); }
+
+    .btn {
+      font-family: inherit; font-size: 13px; font-weight: 600;
+      border-radius: 10px; padding: 8px 14px; cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--surface); color: var(--text);
+      white-space: nowrap;
+      transition: all 0.15s ease; display: inline-flex; align-items: center; gap: 7px;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent); color: #fff; border-color: transparent;
+      box-shadow: 0 6px 18px -6px rgba(59, 130, 246, 0.65);
+    }
+    .btn-primary:hover { background: var(--accent-strong); }
+
+    /* Sections */
+    .tab-panel { display: none; animation: fadeIn 0.22s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 1024px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .kpi-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-card { position: relative; overflow: hidden; }
+    .kpi-card::after {
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      opacity: 0.7;
+    }
+    .kpi-card.highlight::after { background: linear-gradient(90deg, var(--emerald), #3b82f6); opacity: 1; }
+    .kpi-label { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-value { font-size: 30px; font-weight: 800; letter-spacing: -0.03em; margin: 8px 0 6px; }
+    .kpi-sub { font-size: 12.5px; color: var(--text-muted); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .badge-blue { background: var(--accent-soft); color: var(--accent); }
+    .badge-green { background: var(--emerald-soft); color: var(--emerald); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber); }
+    .badge-rose { background: var(--rose-soft); color: var(--rose); }
+
+    /* Decision Banner */
+    .decision-banner {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(16, 185, 129, 0.10));
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .decision-banner h2 { font-size: 15.5px; font-weight: 700; margin-bottom: 4px; }
+    .decision-banner p { font-size: 13.5px; color: var(--text-muted); max-width: 820px; }
+
+    /* Grid 2 col */
+    .grid-2 { display: grid; grid-template-columns: 1.45fr 1fr; gap: 20px; align-items: start; }
+    @media (max-width: 1024px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .card-header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .card-title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; }
+    .card-desc { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+
+    /* Interactive SVG Chart */
+    .chart-wrap {
+      position: relative;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .chart-tooltip {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.14s ease;
+      z-index: 20;
+      min-width: 200px;
+    }
+    .bar-hover { transition: filter 0.18s ease, transform 0.18s ease; cursor: pointer; }
+    .bar-hover:hover { filter: brightness(1.12); }
+
+    .png-preview {
+      width: 100%; border-radius: 12px; border: 1px solid var(--border);
+      display: block; background: #fff;
+    }
+
+    /* Simulator Controls */
+    .sim-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; }
+    @media (max-width: 960px) { .sim-grid { grid-template-columns: 1fr; } }
+
+    .control-group { margin-bottom: 16px; }
+    .control-label {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 13px; font-weight: 600; margin-bottom: 6px;
+    }
+    input[type="range"] {
+      width: 100%; accent-color: var(--accent); cursor: pointer;
+    }
+    select, input[type="text"], input[type="number"] {
+      font-family: inherit; font-size: 13px;
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border-strong); border-radius: 9px;
+      padding: 8px 11px; outline: none; transition: border-color 0.15s;
+    }
+    select:focus, input:focus { border-color: var(--accent); }
+    .w-full { width: 100%; }
+
+    .seg-toggle {
+      display: inline-flex; background: var(--surface-2);
+      border: 1px solid var(--border); border-radius: 10px; padding: 3px;
+    }
+    .seg-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 6px 11px; border-radius: 7px; cursor: pointer;
+    }
+    .seg-btn.active { background: var(--accent); color: #fff; }
+
+    .math-step {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 11px 14px; border-radius: 10px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      margin-bottom: 8px; font-size: 13px;
+    }
+    .math-step.total {
+      background: var(--accent-soft);
+      border-color: rgba(59, 130, 246, 0.35);
+      font-weight: 700;
+    }
+
+    /* Table */
+    .toolbar {
+      display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; margin-bottom: 14px;
+    }
+    .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+    .filter-pill {
+      font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 6px 11px; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text-muted);
+    }
+    .filter-pill.active { background: var(--accent); color: #fff; border-color: transparent; }
+
+    .table-scroll {
+      overflow-x: auto; border: 1px solid var(--border); border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    th {
+      background: var(--surface-2); color: var(--text-muted);
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      padding: 10px 9px; border-bottom: 1px solid var(--border); white-space: nowrap;
+      cursor: pointer; user-select: none;
+    }
+    td {
+      padding: 9px 9px; border-bottom: 1px solid var(--border); vertical-align: middle;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: color-mix(in srgb, var(--accent-soft) 35%, transparent); }
+    tr.grouped-row td { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
+
+    .verify-input {
+      width: 136px; padding: 5px 8px; font-size: 12px;
+      font-family: 'JetBrains Mono', monospace; text-align: right;
+    }
+
+    /* Form Box */
+    .form-pre {
+      background: var(--surface-2); border: 1px solid var(--border-strong);
+      border-radius: 12px; padding: 20px;
+      font-family: 'JetBrains Mono', monospace; font-size: 12.5px; line-height: 1.65;
+      white-space: pre-wrap; color: var(--text);
+    }
+
+    .progress-track {
+      height: 8px; background: var(--surface-2); border-radius: 999px;
+      overflow: hidden; border: 1px solid var(--border); width: 160px;
+    }
+    .progress-fill {
+      height: 100%; background: linear-gradient(90deg, var(--accent), var(--emerald));
+      transition: width 0.25s ease;
+    }
+
+    .toast {
+      position: fixed; right: 24px; bottom: 24px; z-index: 60;
+      background: #0f172a; color: #fff; border: 1px solid rgba(59, 130, 246, 0.45);
+      padding: 11px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0; transform: translateY(10px); pointer-events: none;
+      transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Executive Footer */
+    .site-footer {
+      margin-top: 28px;
+      border-top: 1px solid var(--border);
+      background: color-mix(in srgb, var(--bg-elev) 90%, transparent);
+    }
+    .footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 36px 24px 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr 0.85fr 1.4fr;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    @media (max-width: 960px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 580px) { .footer-grid { grid-template-columns: 1fr; } }
+
+    .footer-col h4 {
+      font-size: 11.5px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 12px;
+    }
+    .footer-desc {
+      font-size: 13px; color: var(--text-muted); margin-top: 12px; max-width: 340px; line-height: 1.6;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-link {
+      background: none; border: none; padding: 0; font-family: inherit;
+      font-size: 13px; color: var(--text-muted); text-decoration: none; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 7px; transition: color 0.15s;
+    }
+    .footer-link:hover { color: var(--accent); }
+    .footer-stat {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      font-size: 12px; padding: 7px 11px; border-radius: 8px;
+      background: var(--surface); border: 1px solid var(--border); margin-bottom: 7px;
+      white-space: nowrap;
+    }
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--text-dim);
+    }
+    .footer-bottom-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.5 8.5C10.5 6.3 12.9 5 16 5C19.1 5 21.5 6.3 21.5 8.5" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M8.5 10.5H23.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <rect x="7" y="12" width="18" height="4.8" rx="2" fill="white"/>
+            <rect x="7" y="18.2" width="18" height="4.8" rx="2" fill="white" fill-opacity="0.88"/>
+            <rect x="7" y="24.4" width="18" height="4.6" rx="2" fill="white" fill-opacity="0.72"/>
+            <circle cx="24" cy="8" r="2.3" fill="#fde047"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title-row">
+            <h1>Nashik Dabba Intel</h1>
+            <span class="brand-tag">Pro 2026</span>
+          </div>
+          <p>Exercise 1: Engineering Campus Demand & AICTE Seat Audit</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Dashboard sections">
+        <button class="tab-btn active" data-tab="overview">Overview & Chart</button>
+        <button class="tab-btn" data-tab="simulator">Revenue Simulator</button>
+        <button class="tab-btn" data-tab="table">AICTE Verification (19)</button>
+        <button class="tab-btn" data-tab="submission">Submission Form</button>
+      </nav>
+
+      <div class="top-actions">
+        <span class="pill-status" title="AICTE verification progress">
+          <span class="dot" id="auditDot"></span>
+          <span id="auditCountText">0 / 19 Verified</span>
+        </span>
+        <button class="btn" id="themeToggle" type="button" title="Toggle Dark / Light theme">Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: OVERVIEW & CHART -->
+    <section class="tab-panel active" id="tab-overview">
+      <div class="kpi-grid">
+        <div class="card kpi-card">
+          <div class="kpi-label">Colleges Counted</div>
+          <div class="kpi-value mono">19</div>
+          <div class="kpi-sub">
+            <span>AICTE / DTE Nashik District</span>
+            <span class="badge badge-blue">DTE Region 05</span>
+          </div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">District Annual Intake</div>
+          <div class="kpi-value mono" id="kpiDistrictIntake">10,710</div>
+          <div class="kpi-sub">
+            <span>40% Hostel/PG: <strong class="mono">4,284</strong></span>
+            <span class="badge badge-amber">[VERIFY]</span>
+          </div>
+        </div>
+
+        <div class="card kpi-card highlight">
+          <div class="kpi-label">Grouped Target Campus</div>
+          <div class="kpi-value mono" id="kpiCampusIntake">1,680</div>
+          <div class="kpi-sub">
+            <span>SITRC (960) + SIEM (720)</span>
+            <span class="badge badge-green">#1 Cluster (15.7%)</span>
+          </div>
+        </div>
+
+        <div class="card kpi-card highlight">
+          <div class="kpi-label">Campus Monthly Revenue</div>
+          <div class="kpi-value mono" id="kpiCampusRev">₹1,42,560</div>
+          <div class="kpi-sub">
+            <span>~<strong class="mono">54</strong> dabbas/day × 22d × ₹120</span>
+            <span class="badge badge-green">District: ₹9,05,520</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="decision-banner">
+        <div>
+          <h2>Recommended Kitchen Location: Mahiravani, Trimbak Road (Sandip Foundation Campus Gate)</h2>
+          <p>
+            Individually, <strong>K. K. Wagh (1,140)</strong> and <strong>MVP KBTCOE (1,020)</strong> lead the district.
+            Grouping co-located <strong>SITRC (960) + SIEM (720)</strong> into one contiguous campus yields <strong>1,680</strong> annual intake
+            — <strong>+47.4% larger</strong> than KKWIEER — with high semi-rural hostel/PG density and zero cross-city delivery split.
+          </p>
+        </div>
+        <button class="btn btn-primary" type="button" onclick="switchTab('submission')">Open Submission Text</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Engineering Student Intake by Campus, Nashik District – 2026</div>
+              <div class="card-desc">Interactive view (Y-axis strictly starts at 0). Hover bars for dabba & revenue details.</div>
+            </div>
+            <div class="seg-toggle">
+              <button class="seg-btn active" type="button" id="viewRequestedBtn">Requested 3 Groups</button>
+              <button class="seg-btn" type="button" id="viewAllBtn">All 19 Colleges</button>
+            </div>
+          </div>
+
+          <div class="chart-wrap" id="interactiveChartContainer">
+            <div class="chart-tooltip" id="chartTooltip"></div>
+            <svg id="mainChartSvg" viewBox="0 0 760 400" width="100%" role="img" aria-label="Campus Intake Chart"></svg>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Submission PNG Export (<span class="mono" style="font-size:13.5px;">nashik_chart.png</span>)</div>
+              <div class="card-desc">300-DPI Matplotlib export ready for assignment upload</div>
+            </div>
+            <a class="btn" href="nashik_chart.png" download="nashik_chart.png">Download PNG</a>
+          </div>
+          <img src="nashik_chart.png" alt="Engineering Student Intake by Campus, Nashik District – 2026" class="png-preview" />
+          <div style="margin-top: 12px; font-size: 12.5px; color: var(--text-muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+            <span>Y-axis baseline: <strong class="mono">0</strong></span>
+            <span>Bars: <strong class="mono">1,680 / 1,140 / 1,020</strong></span>
+            <span>Format: <strong class="mono">300 DPI PNG</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: REVENUE SIMULATOR -->
+    <section class="tab-panel" id="tab-simulator">
+      <div class="sim-grid">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Market & Pricing Parameters</div>
+              <div class="card-desc">Stress-test hostel share, conversion rate, pricing, or 4-year population scaling</div>
+            </div>
+            <button class="btn" type="button" id="resetSimBtn">Reset Defaults</button>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label"><span>Target Campus / Group</span></div>
+            <select id="simCampusSelect" class="w-full"></select>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>Hostel / PG Resident Share</span>
+              <span class="mono badge badge-blue" id="lblHostelPct">40%</span>
+            </div>
+            <input type="range" id="simHostelPct" min="15" max="80" step="1" value="40" />
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>Dabba Order Conversion (of Hostel/PG)</span>
+              <span class="mono badge badge-blue" id="lblOrderPct">8%</span>
+            </div>
+            <input type="range" id="simOrderPct" min="2" max="25" step="0.5" value="8" />
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;">
+            <div>
+              <div class="control-label"><span>Working Days / Month</span></div>
+              <input type="number" id="simDays" class="w-full mono" min="1" max="31" value="22" />
+            </div>
+            <div>
+              <div class="control-label"><span>Price per Dabba (₹)</span></div>
+              <input type="number" id="simPrice" class="w-full mono" min="40" max="500" step="5" value="120" />
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <div>
+              <div style="font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 5px;">Student Base Mode</div>
+              <div class="seg-toggle">
+                <button class="seg-btn active" type="button" data-mult="1" id="mult1Btn">1× Annual Intake</button>
+                <button class="seg-btn" type="button" data-mult="4" id="mult4Btn">4× Full 4-Yr Campus</button>
+              </div>
+            </div>
+            <div>
+              <div style="font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 5px;">Order Rounding</div>
+              <div class="seg-toggle">
+                <button class="seg-btn active" type="button" id="roundYesBtn">Rounded Orders</button>
+                <button class="seg-btn" type="button" id="roundNoBtn">Exact Decimal</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Step-by-Step Revenue Arithmetic</div>
+              <div class="card-desc">Live computation matching <span class="mono">money_calc.md</span> formula: orders × days × price</div>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+            <div>
+              <h3 style="font-size: 13px; color: var(--accent); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em;" id="simTargetTitle">Selected Campus</h3>
+              <div class="math-step"><span>1. Base Students</span><strong class="mono" id="mCampN">1,680</strong></div>
+              <div class="math-step"><span>2. Hostel/PG (<span id="mH1">40%</span>)</span><strong class="mono" id="mCampHostel">672</strong></div>
+              <div class="math-step"><span>3. Dabba Orders (<span id="mO1">8%</span>)</span><strong class="mono" id="mCampOrders">54 (53.76)</strong></div>
+              <div class="math-step"><span>4. Monthly Dabbas (<span id="mD1">22d</span>)</span><strong class="mono" id="mCampDabbas">1,188</strong></div>
+              <div class="math-step total"><span>5. Monthly Revenue</span><strong class="mono" id="mCampRev">₹1,42,560</strong></div>
+            </div>
+
+            <div>
+              <h3 style="font-size: 13px; color: var(--emerald); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em;">All Nashik District (19)</h3>
+              <div class="math-step"><span>1. Base Students</span><strong class="mono" id="mDistN">10,710</strong></div>
+              <div class="math-step"><span>2. Hostel/PG (<span id="mH2">40%</span>)</span><strong class="mono" id="mDistHostel">4,284</strong></div>
+              <div class="math-step"><span>3. Dabba Orders (<span id="mO2">8%</span>)</span><strong class="mono" id="mDistOrders">343 (342.72)</strong></div>
+              <div class="math-step"><span>4. Monthly Dabbas (<span id="mD2">22d</span>)</span><strong class="mono" id="mDistDabbas">7,546</strong></div>
+              <div class="math-step total"><span>5. Monthly Revenue</span><strong class="mono" id="mDistRev">₹9,05,520</strong></div>
+            </div>
+          </div>
+
+          <div style="margin-top: 16px; padding: 14px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); font-size: 13px; color: var(--text-muted);" id="simInsightNote">
+            At Exercise 1 defaults (1× Annual Intake, 40% Hostel/PG, 8% Orders, 22 days, ₹120/dabba), Sandip Foundation Campus captures <strong>15.7%</strong> of Nashik district demand from a single gated location.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: AICTE TABLE & AUDIT -->
+    <section class="tab-panel" id="tab-table">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Nashik District AICTE-Approved Engineering Colleges (19)</div>
+            <div class="card-desc">Enter your Course File Seats and live AICTE Portal Seats below — matches auto-calculate and sync with Submission Form.</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+            <div class="progress-track"><div class="progress-fill" id="auditProgressFill" style="width: 0%;"></div></div>
+            <button class="btn" type="button" id="exportCsvBtn">Export CSV</button>
+            <button class="btn" type="button" id="clearAuditBtn">Reset Audit Inputs</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <input type="text" id="searchInput" placeholder="Search college, DTE code (e.g. 05121), or course..." style="min-width: 280px; flex: 1; max-width: 420px;" />
+          <div class="filter-pills" id="locationFilters">
+            <button class="filter-pill active" data-loc="ALL" type="button">All Locations (19)</button>
+            <button class="filter-pill" data-loc="Nashik City" type="button">Nashik City</button>
+            <button class="filter-pill" data-loc="Mahiravani" type="button">Mahiravani (Grouped)</button>
+            <button class="filter-pill" data-loc="Anjaneri" type="button">Anjaneri</button>
+            <button class="filter-pill" data-loc="Sinnar" type="button">Sinnar</button>
+            <button class="filter-pill" data-loc="Other" type="button">Yeola / Chandwad / Malegaon</button>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th data-sort="sr">#</th>
+                <th data-sort="code">DTE Code</th>
+                <th data-sort="name">College Name & Location</th>
+                <th>Core Courses (B.E./B.Tech)</th>
+                <th data-sort="intake" style="text-align: right;">Reported Intake</th>
+                <th style="text-align: right;">File Seats</th>
+                <th style="text-align: right;">AICTE Seats</th>
+                <th>Same?</th>
+                <th>Status / Notes</th>
+              </tr>
+            </thead>
+            <tbody id="collegeTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: SUBMISSION FORM -->
+    <section class="tab-panel" id="tab-submission">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Final Submission Text (<span class="mono" style="font-size:13.5px;">submission_form.txt</span>)</div>
+            <div class="card-desc">Auto-synced with your AICTE verification inputs. Exact blanks preserved.</div>
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <button class="btn btn-primary" type="button" id="copyFormBtn">Copy Submission Text</button>
+            <button class="btn" type="button" id="downloadFormBtn">Download .txt</button>
+          </div>
+        </div>
+        <pre class="form-pre" id="submissionFormPreview"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand">
+            <div class="brand-icon" style="width:38px;height:38px;border-radius:11px;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.5 8.5C10.5 6.3 12.9 5 16 5C19.1 5 21.5 6.3 21.5 8.5" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                <rect x="7" y="12" width="18" height="4.8" rx="2" fill="white"/>
+                <rect x="7" y="18.2" width="18" height="4.8" rx="2" fill="white" fill-opacity="0.88"/>
+                <rect x="7" y="24.4" width="18" height="4.6" rx="2" fill="white" fill-opacity="0.72"/>
+              </svg>
+            </div>
+            <div>
+              <div class="brand-title-row">
+                <h1 style="font-size:15px;">Nashik Dabba Intel</h1>
+                <span class="brand-tag">Exercise 1</span>
+              </div>
+              <p style="font-size:11.5px;color:var(--text-muted);">Nashik District Engineering Tiffin Market Suite</p>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Unified market sizing, interactive revenue simulation, and AICTE seat-matrix audit across all 19 DTE-listed engineering colleges in Nashik district.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dashboard Views</h4>
+          <ul class="footer-links">
+            <li><button class="footer-link" type="button" onclick="switchTab('overview')">Overview &amp; Campus Chart</button></li>
+            <li><button class="footer-link" type="button" onclick="switchTab('simulator')">Monthly Revenue Simulator</button></li>
+            <li><button class="footer-link" type="button" onclick="switchTab('table')">AICTE Verification (19)</button></li>
+            <li><button class="footer-link" type="button" onclick="switchTab('submission')">Submission Form Preview</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Package Files</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="nashik_chart.png" download="nashik_chart.png">nashik_chart.png (300 DPI)</a></li>
+            <li><a class="footer-link" href="nashik_colleges.csv" download="nashik_colleges.csv">nashik_colleges.csv</a></li>
+            <li><a class="footer-link" href="money_calc.md" download="money_calc.md">money_calc.md</a></li>
+            <li><a class="footer-link" href="submission_form.txt" download="submission_form.txt">submission_form.txt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Market &amp; Audit Snapshot</h4>
+          <div class="footer-stat"><span>District Coverage</span><strong class="mono">19 Colleges • 10,710</strong></div>
+          <div class="footer-stat"><span>Target Kitchen Zone</span><strong class="mono" style="color:var(--accent);">Mahiravani (1,680)</strong></div>
+          <div class="footer-stat"><span>AICTE Audit Progress</span><strong class="mono" id="footerAuditText">0 / 19 Verified</strong></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Nashik Dabba Market Intelligence &bull; Exercise 1: Dabba Service (DTE Region 05)</div>
+        <div class="footer-bottom-right">
+          <span class="pill-status" style="padding:4px 10px;font-size:11.5px;">
+            <span class="dot ok"></span>
+            <span>Table, Chart &amp; Math Synced</span>
+          </span>
+          <button class="btn" style="padding:5px 11px;font-size:12px;" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script>
+    const COLLEGES = [
+      { sr: 1, code: "05121", name: "K. K. Wagh Institute of Engineering Education & Research (KKWIEER)", location: "Panchavati, Nashik", zone: "Nashik City", courses: "Computer, IT, AI & DS, CSD, E&TC, Electrical, Civil, Mechanical, Robotics & Automation, Chemical", intake: 1140, aicteHint: "1,080–1,140", note: "Robotics varies 60 vs 120 across cycles", grouped: false },
+      { sr: 2, code: "05108", name: "MVP Samaj's KBT College of Engineering (KBTCOE)", location: "Gangapur Road, Nashik", zone: "Nashik City", courses: "Computer, IT, AI & DS, Mechanical, Civil, E&TC, Electrical, Instrumentation & Control", intake: 1020, aicteHint: "1,020", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 3, code: "05109", name: "Sandip Institute of Technology and Research Centre (SITRC)", location: "Mahiravani, Trimbak Road, Nashik", zone: "Mahiravani", courses: "Computer, IT, CSE Specializations, E&TC, Electrical, Civil, Mechanical", intake: 960, aicteHint: "960–990", note: "Grouped with SIEM (Mahiravani); confirm BCA exclusion", grouped: true },
+      { sr: 4, code: "05151", name: "MET Bhujbal Knowledge City, Institute of Engineering", location: "Adgaon, Nashik", zone: "Nashik City", courses: "Computer, IT, AI & DS, Mechanical, Civil, Electrical, E&TC, Electronics & Computer", intake: 720, aicteHint: "720", note: "Confirm IT 60 vs 120 in latest EoA", grouped: false },
+      { sr: 5, code: "05331", name: "Sandip Institute of Engineering and Management (SIEM)", location: "Mahiravani, Trimbak Road, Nashik", zone: "Mahiravani", courses: "Computer, E&TC, Mechanical, Civil, Electrical, IT, AI & DS, Automation & Robotics", intake: 720, aicteHint: "720", note: "Grouped with SITRC (Mahiravani campus)", grouped: true },
+      { sr: 6, code: "05177", name: "Matoshri College of Engineering and Research Centre (MCERC)", location: "Eklahare, Nashik", zone: "Nashik City", courses: "Computer, AI & DS, Electronics & Computer, IT, Civil, Electrical, E&TC, Mechanical", intake: 660, aicteHint: "600–660", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 7, code: "05181", name: "Gokhale Education Society's R. H. Sapat College of Engineering", location: "Nashik City", zone: "Nashik City", courses: "Computer, Electrical, E&TC, Mechanical, Civil, AI & DS", intake: 600, aicteHint: "600", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 8, code: "05124", name: "Jagadamba Education Society's S.N.D. College of Engineering", location: "Babulgaon, Yeola, Nashik", zone: "Other", courses: "Computer, Electrical, IT, Civil, Mechanical, Mechatronics, AI & DS, Electronics & Computer", intake: 600, aicteHint: "540–600", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 9, code: "05401", name: "Jawahar Education Society's Institute of Technology (JIT)", location: "Gowardhan, Gangapur Road, Nashik", zone: "Nashik City", courses: "Computer, IT, AI & DS, Electrical, Electronics & Computer, Civil, Mechanical", intake: 600, aicteHint: "519–609", note: "Estimated standard cap; Civil/Mech vary", grouped: false },
+      { sr: 10, code: "05173", name: "SNJB's Late Sau. Kantabai Bhavarlalji Jain College of Engineering", location: "Chandwad, Nashik", zone: "Other", courses: "Computer, AI & DS, Civil, E&TC, Mechanical", intake: 540, aicteHint: "540", note: "Confirm AI & DS / Mech updates on AICTE", grouped: false },
+      { sr: 11, code: "05330", name: "Pune Vidyarthi Griha's (PVG) College of Engineering & SSDIOM", location: "Mhasrul, Dindori Road, Nashik", zone: "Nashik City", courses: "Computer, IT, AI & DS, Mechanical, E&TC", intake: 480, aicteHint: "480", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 12, code: "05418", name: "Guru Gobind Singh College of Engineering & Research Centre", location: "Nashik City", zone: "Nashik City", courses: "Computer, AI & DS, Civil, Electrical, Mechanical, Automation & Robotics", intake: 480, aicteHint: "480", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 13, code: "05182", name: "Kalyani Charitable Trust's Late G. N. Sapkal College of Engineering", location: "Anjaneri, Trimbak Road, Nashik", zone: "Anjaneri", courses: "Computer, Civil, AI & DS, E&TC, Mechanical, Electrical", intake: 390, aicteHint: "390–540", note: "Branch sum 390; directories vary 480–540", grouped: false },
+      { sr: 14, code: "05390", name: "K.V.N. Naik S.P. Sanstha's Loknete Gopinathji Munde Institute", location: "Nashik City", zone: "Nashik City", courses: "Computer, IT, Civil, Electrical, Mechanical, AI & ML", intake: 360, aicteHint: "360–420", note: "Confirm AI & ML 30 vs 60 on AICTE", grouped: false },
+      { sr: 15, code: "05399", name: "Sanghavi College of Engineering", location: "Varvandi, Dindori, Nashik", zone: "Other", courses: "Civil, Computer, IT, Electrical, Mechanical, AI & ML", intake: 360, aicteHint: "360", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 16, code: "05130", name: "Brahma Valley College of Engineering & Research Institute", location: "Anjaneri, Trimbakeshwar, Nashik", zone: "Anjaneri", courses: "Mechanical, Civil, Computer, Electrical", intake: 300, aicteHint: "300", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 17, code: "05184", name: "Amruta Vaishnavi Trust's Shatabdi Institute of Engineering", location: "Agaskhind, Sinnar, Nashik", zone: "Sinnar", courses: "Computer, Mechanical, Electrical, E&TC, Civil", intake: 300, aicteHint: "300", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 18, code: "05125", name: "Pravara Rural Education's Sir Visvesvaraya Institute (SVIT)", location: "Chincholi, Sinnar, Nashik", zone: "Sinnar", courses: "Computer, IT, Chemical, Electronics & Computer", intake: 240, aicteHint: "240", note: "Confirm latest AICTE EoA intake vs file", grouped: false },
+      { sr: 19, code: "05411", name: "Maulana Mukhtar Ahmad Nadvi Technical Campus", location: "Malegaon, Nashik", zone: "Other", courses: "Computer, Civil, Electrical, E&TC, Mechanical", intake: 240, aicteHint: "240", note: "Confirm latest AICTE EoA intake vs file", grouped: false }
+    ];
+
+    const DISTRICT_TOTAL = COLLEGES.reduce((acc, c) => acc + c.intake, 0);
+    const STORAGE_KEY = "dabba_ex1_audit_v1";
+
+    let auditData = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    let chartMode = "requested"; // 'requested' | 'all'
+    let locFilter = "ALL";
+    let searchQuery = "";
+    let sortKey = "sr";
+    let sortAsc = true;
+    let simMultiplier = 1;
+    let simRounded = true;
+
+    const fmtNum = (n) => Number(n).toLocaleString("en-IN");
+    const fmtINR = (n, decimals = 0) =>
+      "₹" + Number(n).toLocaleString("en-IN", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === tabId));
+      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${tabId}`));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    // Theme toggle
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const html = document.documentElement;
+      const isDark = html.getAttribute("data-theme") === "dark";
+      html.setAttribute("data-theme", isDark ? "light" : "dark");
+      document.getElementById("themeToggle").textContent = isDark ? "Dark Mode" : "Light Mode";
+      renderChart();
+    });
+
+    // Chart rendering (Y-axis strictly starts at 0)
+    function renderChart() {
+      const svg = document.getElementById("mainChartSvg");
+      const tooltip = document.getElementById("chartTooltip");
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const axisColor = isDark ? "#475569" : "#94a3b8";
+      const gridColor = isDark ? "rgba(148,163,184,0.14)" : "rgba(15,23,42,0.09)";
+      const labelColor = isDark ? "#e2e8f0" : "#0f172a";
+      const mutedColor = isDark ? "#94a3b8" : "#475569";
+
+      if (chartMode === "requested") {
+        svg.setAttribute("viewBox", "0 0 760 400");
+        const data = [
+          { label: "Sandip Foundation Campus", sub: "(SITRC 960 + SIEM 720)", val: 1680, color: "#3b82f6", role: "Grouped Target (#1)" },
+          { label: "K. K. Wagh Institute", sub: "(KKWIEER, Panchavati)", val: 1140, color: "#475569", role: "Biggest Single (#2)" },
+          { label: "MVP Samaj's KBTCOE", sub: "(Gangapur Road)", val: 1020, color: "#64748b", role: "2nd Biggest Single (#3)" }
+        ];
+        const maxY = 1950;
+        const pad = { top: 36, right: 32, bottom: 72, left: 68 };
+        const w = 760 - pad.left - pad.right;
+        const h = 400 - pad.top - pad.bottom;
+
+        let html = "";
+        for (let yVal = 0; yVal <= 1800; yVal += 300) {
+          const y = pad.top + h - (yVal / maxY) * h;
+          html += `<line x1="${pad.left}" y1="${y}" x2="${760 - pad.right}" y2="${y}" stroke="${gridColor}" stroke-dasharray="4 4" />`;
+          html += `<text x="${pad.left - 10}" y="${y + 4}" text-anchor="end" fill="${mutedColor}" font-size="11.5" class="mono">${fmtNum(yVal)}</text>`;
+        }
+        html += `<line x1="${pad.left}" y1="${pad.top}" x2="${pad.left}" y2="${pad.top + h}" stroke="${axisColor}" stroke-width="1.3" />`;
+        html += `<line x1="${pad.left}" y1="${pad.top + h}" x2="${760 - pad.right}" y2="${pad.top + h}" stroke="${axisColor}" stroke-width="1.3" />`;
+
+        const slotW = w / data.length;
+        const barW = 104;
+        data.forEach((d, idx) => {
+          const cx = pad.left + slotW * idx + slotW / 2;
+          const x = cx - barW / 2;
+          const barH = (d.val / maxY) * h;
+          const y = pad.top + h - barH;
+          const hostel = Math.round(d.val * 0.4);
+          const orders = Math.round(hostel * 0.08);
+          const rev = orders * 22 * 120;
+
+          html += `
+            <g class="bar-hover" data-idx="${idx}" data-name="${d.label}" data-val="${d.val}" data-hostel="${hostel}" data-orders="${orders}" data-rev="${rev}">
+              <rect x="${x}" y="${y}" width="${barW}" height="${barH}" rx="8" fill="${d.color}" />
+              <text x="${cx}" y="${y - 22}" text-anchor="middle" fill="${idx === 0 ? '#60a5fa' : labelColor}" font-size="14" font-weight="800" class="mono">${fmtNum(d.val)}</text>
+              <text x="${cx}" y="${y - 7}" text-anchor="middle" fill="${mutedColor}" font-size="10.5" font-weight="600">${d.role}</text>
+              <text x="${cx}" y="${pad.top + h + 22}" text-anchor="middle" fill="${labelColor}" font-size="12.5" font-weight="700">${d.label}</text>
+              <text x="${cx}" y="${pad.top + h + 39}" text-anchor="middle" fill="${mutedColor}" font-size="11">${d.sub}</text>
+            </g>`;
+        });
+        svg.innerHTML = html;
+      } else {
+        svg.setAttribute("viewBox", "0 0 760 540");
+        const maxX = 1200;
+        const pad = { top: 20, right: 60, bottom: 36, left: 245 };
+        const w = 760 - pad.left - pad.right;
+        const rowH = 24;
+        let html = "";
+        for (let xVal = 0; xVal <= 1200; xVal += 300) {
+          const x = pad.left + (xVal / maxX) * w;
+          html += `<line x1="${x}" y1="${pad.top}" x2="${x}" y2="${pad.top + COLLEGES.length * rowH}" stroke="${gridColor}" stroke-dasharray="3 3" />`;
+          html += `<text x="${x}" y="${pad.top + COLLEGES.length * rowH + 18}" text-anchor="middle" fill="${mutedColor}" font-size="11" class="mono">${fmtNum(xVal)}</text>`;
+        }
+        COLLEGES.forEach((c, idx) => {
+          const y = pad.top + idx * rowH + 3;
+          const barW = (c.intake / maxX) * w;
+          const fill = c.grouped ? "#3b82f6" : (idx < 2 ? "#10b981" : "#64748b");
+          const shortName = c.name.length > 34 ? c.name.slice(0, 32) + "…" : c.name;
+          const hostel = Math.round(c.intake * 0.4);
+          const orders = Math.round(hostel * 0.08);
+          const rev = orders * 22 * 120;
+
+          html += `
+            <g class="bar-hover" data-name="${c.name}" data-val="${c.intake}" data-hostel="${hostel}" data-orders="${orders}" data-rev="${rev}">
+              <text x="${pad.left - 8}" y="${y + 13}" text-anchor="end" fill="${labelColor}" font-size="11">${shortName}</text>
+              <rect x="${pad.left}" y="${y + 2}" width="${barW}" height="15" rx="4" fill="${fill}" />
+              <text x="${pad.left + barW + 6}" y="${y + 13}" fill="${mutedColor}" font-size="11" class="mono">${fmtNum(c.intake)}</text>
+            </g>`;
+        });
+        svg.innerHTML = html;
+      }
+
+      svg.querySelectorAll(".bar-hover").forEach((el) => {
+        el.addEventListener("mousemove", (e) => {
+          const rect = document.getElementById("interactiveChartContainer").getBoundingClientRect();
+          tooltip.innerHTML = `
+            <div style="font-weight:700;margin-bottom:4px;">${el.dataset.name}</div>
+            <div>Intake: <strong class="mono">${fmtNum(el.dataset.val)}</strong></div>
+            <div>40% Hostel/PG: <strong class="mono">${fmtNum(el.dataset.hostel)}</strong></div>
+            <div>8% Dabba Orders: <strong class="mono">${fmtNum(el.dataset.orders)}/day</strong></div>
+            <div style="color:#60a5fa;margin-top:3px;">Est. Revenue: <strong class="mono">${fmtINR(el.dataset.rev)}/mo</strong></div>
+          `;
+          tooltip.style.opacity = "1";
+          tooltip.style.left = Math.min(rect.width - 215, Math.max(8, e.clientX - rect.left + 12)) + "px";
+          tooltip.style.top = Math.max(8, e.clientY - rect.top - 30) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tooltip.style.opacity = "0"; });
+      });
+    }
+
+    document.getElementById("viewRequestedBtn").addEventListener("click", () => {
+      chartMode = "requested";
+      document.getElementById("viewRequestedBtn").classList.add("active");
+      document.getElementById("viewAllBtn").classList.remove("active");
+      renderChart();
+    });
+    document.getElementById("viewAllBtn").addEventListener("click", () => {
+      chartMode = "all";
+      document.getElementById("viewAllBtn").classList.add("active");
+      document.getElementById("viewRequestedBtn").classList.remove("active");
+      renderChart();
+    });
+
+    // Simulator
+    function populateSimSelect() {
+      const sel = document.getElementById("simCampusSelect");
+      const opts = [
+        { label: "Sandip Foundation Campus (SITRC + SIEM) — 1,680", val: 1680, name: "Sandip Foundation Campus (SITRC + SIEM)" },
+        { label: "K. K. Wagh Institute (KKWIEER) — 1,140", val: 1140, name: "K. K. Wagh Institute (KKWIEER)" },
+        { label: "MVP Samaj's KBTCOE — 1,020", val: 1020, name: "MVP Samaj's KBTCOE" },
+        ...COLLEGES.map((c) => ({ label: `${c.code} • ${c.name} — ${fmtNum(c.intake)}`, val: c.intake, name: c.name }))
+      ];
+      sel.innerHTML = opts.map((o, i) => `<option value="${o.val}" data-name="${o.name}" ${i === 0 ? "selected" : ""}>${o.label}</option>`).join("");
+    }
+
+    function updateSimulator() {
+      const sel = document.getElementById("simCampusSelect");
+      const baseCampus = Number(sel.value) * simMultiplier;
+      const baseDist = DISTRICT_TOTAL * simMultiplier;
+      const campusName = sel.options[sel.selectedIndex].dataset.name;
+
+      const hostelPct = Number(document.getElementById("simHostelPct").value);
+      const orderPct = Number(document.getElementById("simOrderPct").value);
+      const days = Math.max(1, Number(document.getElementById("simDays").value) || 22);
+      const price = Math.max(1, Number(document.getElementById("simPrice").value) || 120);
+
+      document.getElementById("lblHostelPct").textContent = `${hostelPct}%`;
+      document.getElementById("lblOrderPct").textContent = `${orderPct}%`;
+      document.getElementById("simTargetTitle").textContent = campusName;
+
+      const calc = (n) => {
+        const h = n * (hostelPct / 100);
+        const oExact = h * (orderPct / 100);
+        const oUsed = simRounded ? Math.round(oExact) : oExact;
+        const dabbas = oUsed * days;
+        const rev = dabbas * price;
+        return { n, h, oExact, oUsed, dabbas, rev };
+      };
+
+      const cRes = calc(baseCampus);
+      const dRes = calc(baseDist);
+
+      document.getElementById("mH1").textContent = `${hostelPct}%`;
+      document.getElementById("mH2").textContent = `${hostelPct}%`;
+      document.getElementById("mO1").textContent = `${orderPct}%`;
+      document.getElementById("mO2").textContent = `${orderPct}%`;
+      document.getElementById("mD1").textContent = `${days}d × ₹${price}`;
+      document.getElementById("mD2").textContent = `${days}d × ₹${price}`;
+
+      document.getElementById("mCampN").textContent = fmtNum(cRes.n);
+      document.getElementById("mCampHostel").textContent = fmtNum(Math.round(cRes.h * 100) / 100);
+      document.getElementById("mCampOrders").textContent = simRounded
+        ? `${fmtNum(cRes.oUsed)} (exact: ${cRes.oExact.toFixed(2)})`
+        : cRes.oExact.toFixed(2);
+      document.getElementById("mCampDabbas").textContent = fmtNum(Math.round(cRes.dabbas * 100) / 100);
+      document.getElementById("mCampRev").textContent = fmtINR(cRes.rev, simRounded ? 0 : 2);
+
+      document.getElementById("mDistN").textContent = fmtNum(dRes.n);
+      document.getElementById("mDistHostel").textContent = fmtNum(Math.round(dRes.h * 100) / 100);
+      document.getElementById("mDistOrders").textContent = simRounded
+        ? `${fmtNum(dRes.oUsed)} (exact: ${dRes.oExact.toFixed(2)})`
+        : dRes.oExact.toFixed(2);
+      document.getElementById("mDistDabbas").textContent = fmtNum(Math.round(dRes.dabbas * 100) / 100);
+      document.getElementById("mDistRev").textContent = fmtINR(dRes.rev, simRounded ? 0 : 2);
+
+      const share = ((cRes.n / dRes.n) * 100).toFixed(1);
+      document.getElementById("simInsightNote").innerHTML =
+        `With <strong>${simMultiplier}×</strong> student base, <strong>${hostelPct}%</strong> hostel/PG share, and <strong>${orderPct}%</strong> dabba orders over <strong>${days} days @ ₹${price}</strong>, ` +
+        `<strong>${campusName}</strong> represents <strong>${share}%</strong> of the Nashik district engineering market (${fmtINR(cRes.rev, simRounded ? 0 : 2)}/month).`;
+    }
+
+    ["simCampusSelect", "simHostelPct", "simOrderPct", "simDays", "simPrice"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", updateSimulator);
+    });
+    document.getElementById("mult1Btn").addEventListener("click", () => {
+      simMultiplier = 1;
+      document.getElementById("mult1Btn").classList.add("active");
+      document.getElementById("mult4Btn").classList.remove("active");
+      updateSimulator();
+    });
+    document.getElementById("mult4Btn").addEventListener("click", () => {
+      simMultiplier = 4;
+      document.getElementById("mult4Btn").classList.add("active");
+      document.getElementById("mult1Btn").classList.remove("active");
+      updateSimulator();
+    });
+    document.getElementById("roundYesBtn").addEventListener("click", () => {
+      simRounded = true;
+      document.getElementById("roundYesBtn").classList.add("active");
+      document.getElementById("roundNoBtn").classList.remove("active");
+      updateSimulator();
+    });
+    document.getElementById("roundNoBtn").addEventListener("click", () => {
+      simRounded = false;
+      document.getElementById("roundNoBtn").classList.add("active");
+      document.getElementById("roundYesBtn").classList.remove("active");
+      updateSimulator();
+    });
+    document.getElementById("resetSimBtn").addEventListener("click", () => {
+      document.getElementById("simCampusSelect").selectedIndex = 0;
+      document.getElementById("simHostelPct").value = 40;
+      document.getElementById("simOrderPct").value = 8;
+      document.getElementById("simDays").value = 22;
+      document.getElementById("simPrice").value = 120;
+      simMultiplier = 1;
+      simRounded = true;
+      document.getElementById("mult1Btn").classList.add("active");
+      document.getElementById("mult4Btn").classList.remove("active");
+      document.getElementById("roundYesBtn").classList.add("active");
+      document.getElementById("roundNoBtn").classList.remove("active");
+      updateSimulator();
+      showToast("Reset simulator to Exercise 1 defaults");
+    });
+
+    // AICTE Table & Inline Audit
+    function getMatchBadge(fileVal, aicteVal) {
+      if (!fileVal && !aicteVal) return `<span class="badge badge-amber">[VERIFY]</span>`;
+      if (!fileVal || !aicteVal) return `<span class="badge badge-amber">Partial</span>`;
+      return Number(fileVal) === Number(aicteVal)
+        ? `<span class="badge badge-green">Same</span>`
+        : `<span class="badge badge-rose">Mismatch</span>`;
+    }
+
+    function updateAuditStats() {
+      let verified = 0;
+      COLLEGES.forEach((c) => {
+        const entry = auditData[c.code];
+        if (entry && entry.file && entry.aicte) verified++;
+      });
+      document.getElementById("auditCountText").textContent = `${verified} / 19 Verified`;
+      const fAudit = document.getElementById("footerAuditText");
+      if (fAudit) fAudit.textContent = `${verified} / 19 Verified`;
+      document.getElementById("auditProgressFill").style.width = `${(verified / 19) * 100}%`;
+      document.getElementById("auditDot").classList.toggle("ok", verified >= 2);
+      renderSubmissionForm();
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById("collegeTableBody");
+      const q = searchQuery.toLowerCase().trim();
+      let list = COLLEGES.filter((c) => {
+        const locOk = locFilter === "ALL" || c.zone === locFilter;
+        const qOk = !q || c.name.toLowerCase().includes(q) || c.code.includes(q) || c.courses.toLowerCase().includes(q) || c.location.toLowerCase().includes(q);
+        return locOk && qOk;
+      });
+
+      list.sort((a, b) => {
+        const dir = sortAsc ? 1 : -1;
+        if (sortKey === "intake" || sortKey === "sr") return (a[sortKey] - b[sortKey]) * dir;
+        return String(a[sortKey]).localeCompare(String(b[sortKey])) * dir;
+      });
+
+      tbody.innerHTML = list.map((c) => {
+        const entry = auditData[c.code] || { file: "", aicte: "" };
+        return `
+          <tr class="${c.grouped ? "grouped-row" : ""}">
+            <td class="mono">${c.sr}</td>
+            <td class="mono"><strong>${c.code}</strong></td>
+            <td>
+              <div style="font-weight:600;">${c.name} ${c.grouped ? '<span class="badge badge-blue">Grouped Campus</span>' : ""}</div>
+              <div style="font-size:11.5px;color:var(--text-muted);">${c.location}</div>
+            </td>
+            <td style="font-size:12px;color:var(--text-muted);max-width:260px;">${c.courses}</td>
+            <td class="mono" style="text-align:right;font-weight:700;">${fmtNum(c.intake)}</td>
+            <td style="text-align:right;">
+              <input class="verify-input" id="file-${c.code}" name="file-${c.code}" aria-label="Course file seats for ${c.name}" type="number" min="0" placeholder="[VERIFY]" value="${entry.file}" data-code="${c.code}" data-field="file" />
+            </td>
+            <td style="text-align:right;">
+              <input class="verify-input" id="aicte-${c.code}" name="aicte-${c.code}" aria-label="AICTE seats for ${c.name}" title="DTE/AICTE reference: ${c.aicteHint}" type="number" min="0" placeholder="ref ${c.aicteHint}" value="${entry.aicte}" data-code="${c.code}" data-field="aicte" />
+            </td>
+            <td>${getMatchBadge(entry.file, entry.aicte)}</td>
+            <td style="font-size:11.5px;color:var(--text-muted);max-width:200px;">${c.note}</td>
+          </tr>`;
+      }).join("");
+
+      tbody.querySelectorAll(".verify-input").forEach((inp) => {
+        inp.addEventListener("input", (e) => {
+          const code = e.target.dataset.code;
+          const field = e.target.dataset.field;
+          if (!auditData[code]) auditData[code] = { file: "", aicte: "" };
+          auditData[code][field] = e.target.value.trim();
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(auditData));
+          // update badge in same row without losing input focus
+          const row = e.target.closest("tr");
+          row.cells[7].innerHTML = getMatchBadge(auditData[code].file, auditData[code].aicte);
+          updateAuditStats();
+        });
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderTable();
+    });
+    document.querySelectorAll(".filter-pill").forEach((p) => {
+      p.addEventListener("click", () => {
+        locFilter = p.dataset.loc;
+        document.querySelectorAll(".filter-pill").forEach((x) => x.classList.toggle("active", x === p));
+        renderTable();
+      });
+    });
+    document.querySelectorAll("th[data-sort]").forEach((th) => {
+      th.addEventListener("click", () => {
+        const key = th.dataset.sort;
+        if (sortKey === key) sortAsc = !sortAsc;
+        else { sortKey = key; sortAsc = key !== "intake"; }
+        renderTable();
+      });
+    });
+
+    document.getElementById("clearAuditBtn").addEventListener("click", () => {
+      auditData = {};
+      localStorage.removeItem(STORAGE_KEY);
+      renderTable();
+      updateAuditStats();
+      showToast("Cleared local AICTE audit entries");
+    });
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      const header = "Sr_No,DTE_Code,College_Name,Location,Core_Courses,Reported_Intake,File_Seats,AICTE_Seats,Same_As_File,Status_Flag\n";
+      const rows = COLLEGES.map((c) => {
+        const e = auditData[c.code] || { file: "", aicte: "" };
+        const fileVal = e.file || "[VERIFY]";
+        const aicteVal = e.aicte || `[VERIFY: ref ${c.aicteHint}]`;
+        const sameVal = (e.file && e.aicte) ? (Number(e.file) === Number(e.aicte) ? "Yes" : "No") : "[VERIFY]";
+        return `${c.sr},${c.code},"${c.name}","${c.location}","${c.courses}",${c.intake},"${fileVal}","${aicteVal}","${sameVal}","${c.note}"`;
+      }).join("\n");
+      const blob = new Blob([header + rows], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "nashik_colleges_verified.csv"; a.click();
+      URL.revokeObjectURL(url);
+      showToast("Exported nashik_colleges_verified.csv");
+    });
+
+    // Submission Form Live Sync
+    function buildSubmissionText() {
+      const c1 = auditData["05121"] || {};
+      const c2 = auditData["05108"] || {};
+      const sameText = (e) => (e.file && e.aicte) ? (Number(e.file) === Number(e.aicte) ? "Yes" : "No") : "[VERIFY]";
+
+      return `AI tool I used (ChatGPT, Gemini or Claude): Gemini
+
+THE AI'S NUMBERS
+Students in Nashik district: 10,710 [VERIFY against course file]
+Colleges the AI counted: 19
+Biggest campus, and its students: K. K. Wagh Institute of Engineering Education & Research (KKWIEER), 1,140 [VERIFY]
+Second biggest campus, and its students: MVP Samaj's KBT College of Engineering (KBTCOE), 1,020 [VERIFY]
+Colleges I put together as one campus: Sandip Institute of Technology & Research Centre (SITRC, 960) + Sandip Institute of Engineering & Management (SIEM, 720) = Sandip Foundation Campus, Mahiravani (1,680) [VERIFY]
+
+THE MONEY
+Students on my campus (which campus?): 1,680 (Sandip Foundation Campus: SITRC + SIEM, Mahiravani)
+40% live in hostels or PGs: 672
+8% of those order a dabba: 54 (exact: 53.76)
+Money a month (orders × 22 days × ₹120): ₹1,42,560 (exact: ₹1,41,926.40)
+The same for all of Nashik district, a month: ₹9,05,520 (exact: ₹9,04,780.80; based on 343 rounded / 342.72 exact orders from 4,284 hostel/PG students out of 10,710 total intake)
+
+CHECKED ON AICTE (college, courses, seats in the file, seats on AICTE, same?)
+1. K. K. Wagh Institute of Engineering Education & Research (KKWIEER, DTE 05121) | Courses: Computer, IT, AI & DS, Computer Science & Design, E&TC, Electrical, Civil, Mechanical, Robotics & Automation, Chemical | Seats in the file: ${c1.file || "[VERIFY]"} | Seats on AICTE: ${c1.aicte || "[VERIFY - DTE/College ref 1,080–1,140]"} | Same?: ${sameText(c1)}
+2. MVP Samaj's KBT College of Engineering (KBTCOE, DTE 05108) | Courses: Computer, IT, AI & DS, Mechanical, Civil, E&TC, Electrical, Instrumentation & Control | Seats in the file: ${c2.file || "[VERIFY]"} | Seats on AICTE: ${c2.aicte || "[VERIFY - DTE/CET ref 1,020]"} | Same?: ${sameText(c2)}
+
+MY DECISION
+I kept all 19 AICTE-approved/DTE-listed engineering colleges in Nashik district (10,710 total intake) [VERIFY]. I put these colleges together as one campus: Sandip Institute of Technology & Research Centre (SITRC, 960) and Sandip Institute of Engineering & Management (SIEM, 720), forming the Sandip Foundation Campus at Mahiravani (1,680 combined intake).
+My chart shows that the grouped Sandip Foundation Campus (1,680) is substantially larger than both K. K. Wagh Institute (1,140) and MVP Samaj's KBTCOE (1,020). So I will put my kitchen near Mahiravani on Trimbak Road (outside the Sandip Foundation Campus gate), because it lets a single kitchen serve 1,680 engineering intake students (~15.7% of Nashik district's total) in one concentrated semi-rural zone with high hostel/PG residency, generating an estimated ₹1,42,560/month from ~54 daily dabba orders with minimal delivery radius.`;
+    }
+
+    function renderSubmissionForm() {
+      document.getElementById("submissionFormPreview").textContent = buildSubmissionText();
+    }
+
+    document.getElementById("copyFormBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(buildSubmissionText());
+        showToast("Copied submission text to clipboard!");
+      } catch {
+        showToast("Select and copy text manually if browser blocked clipboard");
+      }
+    });
+
+    document.getElementById("downloadFormBtn").addEventListener("click", () => {
+      const blob = new Blob([buildSubmissionText()], { type: "text/plain;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "submission_form.txt"; a.click();
+      URL.revokeObjectURL(url);
+      showToast("Downloaded submission_form.txt");
+    });
+
+    // Init
+    populateSimSelect();
+    updateSimulator();
+    renderChart();
+    renderTable();
+    updateAuditStats();
+  </script>
+</body>
+</html>
