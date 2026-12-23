@@ -1,5 +1,7 @@
 # dabba-Service
 
+**Live Dashboard:** https://pratyush866.github.io/dabba-Service/ *(once GitHub Pages is enabled on `main`)*
+
 Market sizing, AICTE seat-matrix audit, and monthly revenue model for launching a student dabba (tiffin) service across **19 AICTE-approved / DTE-listed engineering colleges** in Nashik district (**10,710** reported annual UG intake).
 
 ## Key Highlights
